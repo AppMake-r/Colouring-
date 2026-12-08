@@ -1,0 +1,6 @@
+{
+  "name": "Inkpress Studio",
+  "description": "Original AI colouring book creator with printable high-resolution PNG pages and multi-page PDF book builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
